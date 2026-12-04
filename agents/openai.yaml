@@ -1,0 +1,4 @@
+interface:
+  display_name: "从读者出发写作"
+  short_description: "按读者和文体选择叙述顺序，把写作和查证时间用在真正影响理解的地方"
+  default_prompt: "用 $reader-first-writing 按目标读者和这篇作品的用途组织内容。"
